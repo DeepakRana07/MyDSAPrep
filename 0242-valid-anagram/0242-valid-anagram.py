@@ -2,27 +2,30 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
 
 
-        map={};
+       map={};
 
-        if(len(s)!=len(t)):
+       for i in s :
+        if i in map:
+            map[i]+=1;
+        else:
+            map[i]=1 
+
+
+       for j in t :
+         if j in map:
+            map[j]-=1;
+         else:
+            map[j]=-1;  
+
+       for ch in map.values():
+        if ch!=0:
             return False;
+       return True;        
 
-        for i in range(len(s)):
-            if(s[i] in map):
-                map[s[i]]+=1;
-            else:
-                map[s[i]]=1;
+        
 
-        for i in range(len(t)):
-            if(t[i] in map):
-                map[t[i]]-=1;
-            else:
-                map[s[i]]=1;                
-
-        for values in map.items():
-            if(values[1]!=0):
-                return False;       
-        return True;
+       
+        
 
 
 
