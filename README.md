@@ -7,10 +7,12 @@ Comprehensive Data Structures and Algorithms practice, tracking my journey and s
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -52,4 +54,12 @@ Comprehensive Data Structures and Algorithms practice, tracking my journey and s
 | [1741-find-total-time-spent-by-each-employee](https://github.com/DeepakRana07/MyDSAPrep/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/DeepakRana07/MyDSAPrep/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/DeepakRana07/MyDSAPrep/tree/master/1873-calculate-special-bonus) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/DeepakRana07/MyDSAPrep/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
